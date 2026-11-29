@@ -48,6 +48,7 @@ We do value open collaboration and knowledge sharing, so we recommend not to lim
 - [LabelStudio](https://github.com/heartexlabs/label-studio) - Label Studio is an open-source data labeling tool. It lets you label data types like audio, text, images, videos, and time series with a simple and straightforward UI and export to various model formats.
 - [LightlyStudio](https://github.com/lightly-ai/lightly-studio) - LightlyStudio is an open source tool for curating, annotating, and managing vision datasets (images and videos). It supports embedding-based auto-selection, annotation, and auto-labeling for bounding boxes, segmentation, and captions.
 - [Awesome Open Source Data Annotation & Labeling Tools](https://github.com/zenml-io/awesome-open-data-annotation) - A list of the open-source tools available (sorted by task type) for anyone who wants to label data. Only actively maintained tools are listed.
+- [Data Annotation Tools Compared](https://dataannotationtools.com/) - A comparison of 28 data annotation and labeling tools sorted by data type (images, video, text, 3D point clouds), with license, where each tool runs, published price and a source for every fact.
 
 ## 🛠️ Data Preparation
 - [DataFix](https://github.com/AI-sandbox/DataFix) - DataFix is a Python tool for detecting and correcting distribution shifts between a reference and a query dataset. It detects shifts, localizes the specific features responsible for the shift, and corrects them efficiently.
