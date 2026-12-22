@@ -27,6 +27,7 @@ We do value open collaboration and knowledge sharing, so we recommend not to lim
 - [D-Tale](https://github.com/man-group/dtale) - Is an open-source python auto-visualization library that brings you an easy way to view & analyze Pandas data structures. It integrates seamlessly with ipython notebooks & python/ipython terminals.
 - [Data Profiler](https://github.com/capitalone/DataProfiler) - The DataProfiler is a Python library designed to make data analysis, monitoring, and sensitive data detection easy.
 - [whylogs](https://github.com/whylabs/whylogs) - whylogs is the open source standard for data logging. It uses data profiling techniques to create *whylogs profiles*, which can be used as logs to enable monitoring and observability for data pipelines and ML models
+- [datagrade](https://github.com/ohalukdemirhan/datagrade) - Scores a Pandas or Polars DataFrame, or an R data frame, on the ISO/IEC 25012 data quality model, without a schema or data dictionary.
 
 ## 🔐 Synthetic Data
 
